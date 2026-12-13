@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Consultorio.Negocio</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Consultorio.Entidades\Consultorio.Entidades.csproj" />
+    <ProjectReference Include="..\Consultorio.Datos\Consultorio.Datos.csproj" />
+  </ItemGroup>
+</Project>
