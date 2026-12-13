@@ -2,3 +2,4 @@ bin/
 obj/
 .vs/
 *.user
+/Consultorio.Presentacion/App.config
