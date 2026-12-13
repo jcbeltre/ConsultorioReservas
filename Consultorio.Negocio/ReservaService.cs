@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Configuration;
 using System.Linq;
 using System.Threading.Tasks;
-using Consultorio.Datos;
 using Consultorio.Datos.Repositorios;
 using Consultorio.Entidades;
 

@@ -76,7 +76,7 @@ namespace Consultorio.Presentacion.Formularios
 
             col.Controls.Add(new Label
             {
-                Text = "Demo: admin@consultorio.com / Admin123*\n          maria@correo.com / Cliente123*",
+                Text = "Demo: admin@consultorio.com / Admin123*\n",
                 ForeColor = Tema.TextoSuave, Font = Tema.Pequena, AutoSize = true, Margin = new Padding(0, 26, 0, 0)
             });
 
@@ -110,6 +110,24 @@ namespace Consultorio.Presentacion.Formularios
                 Cursor = Cursors.Default;
                 btnIngresar.Enabled = true;
             }
+        }
+
+        private void InitializeComponent()
+        {
+            this.SuspendLayout();
+            // 
+            // FrmLogin
+            // 
+            this.ClientSize = new System.Drawing.Size(282, 253);
+            this.Name = "FrmLogin";
+            this.Load += new System.EventHandler(this.FrmLogin_Load);
+            this.ResumeLayout(false);
+
+        }
+
+        private void FrmLogin_Load(object sender, EventArgs e)
+        {
+
         }
 
         private void Registrar()

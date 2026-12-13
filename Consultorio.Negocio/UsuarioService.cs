@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using Consultorio.Datos;
 using Consultorio.Datos.Repositorios;
 using Consultorio.Entidades;
 

@@ -1,6 +1,4 @@
-using Consultorio.Datos.Repositorios;
-
-namespace Consultorio.Datos
+namespace Consultorio.Datos.Repositorios
 {
     /// <summary>
     /// PATRÓN FACTORY: punto único donde se crean los repositorios.
